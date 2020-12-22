@@ -1,6 +1,18 @@
 ## Variables:
-  - **key**: your API Key.
-  - .... (insert stuff from Gnome's wiki)
+  - **key, secret**: This is where you enter your API KEYS from your exchange of choice, make sure that you enable trading & enable futures if you are using binance.
+  - **auto_qty**: Toggle this True/False to enable automatic position sizing based on your balance.
+  - **percentbal**: Use a percentage value here to be used the auto_qty setting, this will tell the bot how much of your balance to use for each buy. Ths bot can be very aggressive on big moves so you want to make sure you account for a multitude of buys/sells to come through at any given time, we recommend using a value of less the 0.25 here, higher than that is considered VERY AGGRESSIVE if you would like to run more conservative lower this value.
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+  - ****: 
+
   - **botName**: name for your bot [LHP001]
   - **maxPositions**: Maximum orders you want to have open at the same time [3] 
   - **maxPairs**: Maximum pairs you want to trade, always the top of the chart is used [8]
