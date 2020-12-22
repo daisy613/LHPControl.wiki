@@ -16,7 +16,7 @@
   - **tradingEnabled**: if unchecked, will not run WebSocket process.
   - **refreshTime**: the interval for script getting new values for coins.json (default: 5)
 
-# Coin variables:
+## Coin variables:
   - **longOffset**: "2.7" explanation
   - **shortOffset**: "2.7" explanation
   - **lickValue**: "1000" explanation
