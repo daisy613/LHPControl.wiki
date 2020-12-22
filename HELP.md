@@ -1,6 +1,4 @@
-# HELP
-
-LHPControl app is a GUI wrapper and additional variable pair logic for @cryptognome's LickHunterPro bot.
+**_LHPControl app features additional variable pair logic and a beautiful GUI wrapper and for @cryptognome's LickHunterPro bot._**
 
 ## Variables:
   - **key**: your API Key.
