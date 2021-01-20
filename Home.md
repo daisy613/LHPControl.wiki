@@ -29,11 +29,13 @@
 * **GeoIP:** Displays your geo IP information and warns you if your IP is US-based. You can use an IP webproxy to mask your IP. Get one [here](https://www.webshare.io/?referral_code=wn3nlqpeqog7).
 * **Default settings:** if the bot root directory does not contain any settings files, creates them with default settings.
 * **CPU/Memory stats:** displays the current processor and memory utilisation per each process.
+* **Automatic change of marginType:** Select the margin type you want to assign to your coins - Isolated or Cross
+* **Today's and Overall PnL:** displays your profits and percentages.
+* **Export My Setting:** Export your settings in a concise way to show on the chats.
 
 ### Coming features:
 
 * Download recent trading history.
-* Display today's Profit&Loss stats.
 * Dynamic lickValue and offsets per coin.
 * Send email alerts to user when errors appear in error logs.
 * Custom profiles.
@@ -45,6 +47,8 @@
 * Install the latest version of [LickHunterPro](https://github.com/CryptoGnome/LickHunterPRO/releases/latest) into **a new folder** (Example: C:\BOTS\LHP001\).
 * [Download](https://github.com/daisy613/LHPControl/releases/latest) the latest LHPC.exe and place in the root of the LickHunterPro folder.
 * Run LHPC.exe
+* If the executable doesn't start, right-click > Properties, and checkmark Unblock.
+* On Windows 8 and Server 2012 you need to install Powershell 5 to run LHPC.
 
 ## Usage
 
@@ -72,13 +76,13 @@
   - **tradingMode**: Choose a mode to base match your pairs. Modes: 1. staticPairs 2. whitelist 3. tradingAge. [1]
   - **staticPairs**: Trade only the pairs you want to trade.
   - **whitelist**: Set your personal whitelist of pairs you want to be able to trade.
-  - **tradingAge**: All coins below trading age will not be traded. [14]
+  - **tradingAge**: All coins below trading age will not be traded, in days. [14]
   - **blacklist**: You can blacklist coins that are that are higher than your trading age, so they won't be traded.
   - **tradePairs**: Choose 1, 2, 3 or 4, depending what chart your want to base your pairs on (1. Top 10 burned by Volume - 24h, 2. Top 10 by Liq-Events - 24h, 3. Average Liq-Volume in USD - 24h, 4. Average Liq-Amount - 24h). [1]
   - **fundingRateThreshold**: true or false, default is false, set to true if you don't want to trade pairs with a high Funding Rate. [false]
   - **maxFundingRate**: For explanation about funding rate you can read go [here](https://www.binance.com/en/support/faq/360033525031)
-  - **tradingEnabled**: if unchecked, will not run WebSocket process.
-  - **refreshTime**: interval at which the script will poll for new values for coins.json. Avoid setting it too low (default: 15).
+  - **marginType**: Assign Isolated or Cross margin to your coins.
+  - **refreshTime**: interval in secs at which the script will poll for new values for coins.json. Avoid setting it too low (default: 15).
 
 
 ## Troubleshooting
@@ -96,11 +100,12 @@ Try the following methods:
     * pm2 update
 * Reboot your PC and try to run LHPC.
 * If you still have an issue:
-    * Create a debugDump by clicking on the debugDump button.
-    * Submit the details to [LHPC Issues](https://github.com/daisy613/LHPControl/issues). Please include your debugDump.txt file that you generated earlier.
+    * Create a debugData file by clicking on the debugData button.
+    * Submit the details to [LHPC Issues](https://github.com/daisy613/LHPControl/issues). Please include your debugData.txt file that you generated earlier.
 
 
 ## Donations
 
 * BTC: 199egmtTkcLVRHb2b88XBbQpyzM3pyVQw3
 * ETH: 0xf22a12C4bA41951D7DCC266051D756d5cD4bA8E2
+* USDT: 0x76ef5fe0138c6863a0f90523c38fcd645da38ebf
