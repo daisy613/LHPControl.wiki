@@ -1,6 +1,6 @@
 # LHPControl
 
-![LHCP](https://i.imgur.com/rdnSo79.png)
+![LHCP](https://i.imgur.com/Jt4mwWC.png)
 
 ## Description
 
